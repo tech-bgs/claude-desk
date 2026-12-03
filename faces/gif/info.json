@@ -1,0 +1,117 @@
+{
+ "idle": {
+  "frames": 60,
+  "ms": 4800,
+  "kb": 19
+ },
+ "calm": {
+  "frames": 60,
+  "ms": 4800,
+  "kb": 16
+ },
+ "idle2": {
+  "frames": 60,
+  "ms": 4800,
+  "kb": 18
+ },
+ "content": {
+  "frames": 60,
+  "ms": 4800,
+  "kb": 29
+ },
+ "bored": {
+  "frames": 60,
+  "ms": 4800,
+  "kb": 22
+ },
+ "listen_in": {
+  "frames": 6,
+  "ms": 480,
+  "kb": 3
+ },
+ "listen": {
+  "frames": 60,
+  "ms": 4800,
+  "kb": 30
+ },
+ "think_in": {
+  "frames": 12,
+  "ms": 960,
+  "kb": 4
+ },
+ "think": {
+  "frames": 50,
+  "ms": 4000,
+  "kb": 23
+ },
+ "nervous": {
+  "frames": 40,
+  "ms": 3200,
+  "kb": 19
+ },
+ "talk": {
+  "frames": 26,
+  "ms": 2080,
+  "kb": 14
+ },
+ "idea": {
+  "frames": 20,
+  "ms": 1600,
+  "kb": 5
+ },
+ "happy": {
+  "frames": 30,
+  "ms": 2400,
+  "kb": 11
+ },
+ "excited": {
+  "frames": 30,
+  "ms": 2400,
+  "kb": 27
+ },
+ "wink": {
+  "frames": 30,
+  "ms": 2400,
+  "kb": 19
+ },
+ "love": {
+  "frames": 30,
+  "ms": 2400,
+  "kb": 32
+ },
+ "shy": {
+  "frames": 40,
+  "ms": 3200,
+  "kb": 28
+ },
+ "surprised": {
+  "frames": 20,
+  "ms": 1600,
+  "kb": 5
+ },
+ "shock": {
+  "frames": 20,
+  "ms": 1600,
+  "kb": 11
+ },
+ "angry": {
+  "frames": 30,
+  "ms": 2400,
+  "kb": 28
+ },
+ "sad": {
+  "frames": 40,
+  "ms": 3200,
+  "kb": 27
+ },
+ "sob": {
+  "frames": 34,
+  "ms": 2720,
+  "kb": 16
+ },
+ "sleep": {
+  "frames": 80,
+  "ms": 6400,
+  "kb": 42
+ }
+}
