@@ -1,6 +1,6 @@
-# 클로드 책상 로봇 (claude-desk)
+# 클로드 데스크 (Claude Desk)
 
-책상 위 작은 노란 로봇 **클로드**의 케이스 파일, 얼굴 그림, 보드에 넣는 얼굴 묶음이에요.
+책상 위 작은 노란 로봇 **클로드 데스크**의 케이스 파일, 얼굴 그림, 보드에 넣는 얼굴 묶음이에요.
 "헤이 클로드" 하고 부르면 대답하는 맥 앱과 함께 써요. 맥 앱은 이 저장소에 들어 있지 않아요.
 
 ![표정](faces/전체표정.png)
@@ -83,4 +83,4 @@ python3 make_faces_claude.py
 
 - 클로드(Claude)는 Anthropic의 AI 이름이에요. 이 로봇은 Anthropic의 공식 제품이 아니고, 개인이 만든 거예요.
 - 얼굴 묶음(`board/claude_assets.bin`)에는 모니펫 보드 프로그램의 기본 파일이 함께 들어 있어요. 그 출처와 라이선스는 [모니펫 저장소](https://github.com/tech-bgs/monipet)에 있어요.
-- 케이스와 설명서는 Apache License 2.0이에요 (`LICENSE`).
+- 케이스와 설명서는 Apache License 2.0이에요. 얼굴 그림은 클로드 데스크 얼굴이라고 밝히면 써도 돼요. 자세한 건 `LICENSE`에 있어요.

@@ -1,57 +1,62 @@
-모니펫 사용 조건 / MoniPet licensing
+클로드 데스크 사용 조건 / Claude Desk licensing
 Copyright 2026 tech-bgs (방구석 테크랩)
 
-이 파일은 이 저장소에 있는 파일에만 적용돼요. 모니펫 맥 앱에는 적용되지 않아요.
+이 파일은 이 저장소에 있는 파일에만 적용돼요. 클로드 데스크 맥 앱에는 적용되지 않아요.
 This file covers the files in this repository only. It does not cover the
-MoniPet Mac app.
+Claude Desk Mac app.
 
-1. 케이스, 설명서, 우리가 고친 보드 프로그램 / Case, documentation, and our firmware changes
+클로드 데스크는 개인이 만든 프로젝트예요. Anthropic의 공식 제품이 아니고, Anthropic과
+관계가 없어요. Claude는 Anthropic의 상표예요.
+Claude Desk is an independent project. It is not made, sponsored, or endorsed
+by Anthropic. Claude is a trademark of Anthropic.
 
-case/ 의 케이스 파일, 이 저장소의 설명서, 우리가 보드 프로그램에서 고친 부분은
-아래에 있는 Apache License 2.0을 따라요. 뽑고, 고치고, 나누고, 팔아도 돼요.
+1. 케이스, 설명서 / Case and documentation
+
+case/ 의 케이스 파일, faces/make_faces_claude.py, 이 저장소의 설명서는 아래에 있는
+Apache License 2.0을 따라요. 뽑고, 고치고, 나누고, 팔아도 돼요.
 이 사용 조건과 출처(tech-bgs)를 같이 남기고, 고친 파일에는 고쳤다고 적어 주세요.
 
-The case files under case/, the documentation in this repository, and our own
-changes to the firmware are licensed under the Apache License, Version 2.0,
+The case files under case/, faces/make_faces_claude.py, and the documentation
+in this repository are licensed under the Apache License, Version 2.0,
 reproduced below.
 
-2. 모니펫 캐릭터 그림 / MoniPet character artwork
+2. 클로드 데스크 얼굴 그림 / Claude Desk face artwork
 
-faces/ 의 얼굴 그림과 움직임, 그리고 보드 프로그램 파일 안에 들어 있는 같은 그림은
+faces/ 의 얼굴 그림과 움직임, 그리고 board/claude_assets.bin 안에 들어 있는 같은 그림은
 위와 따로, 아래 조건을 따라요.
 
 - 써도 되고, 복사하고, 보여 주고, 고치고, 다시 나눠도 돼요. 내 기기에 넣어도 돼요.
 - 돈을 버는 데 쓰는 것을 모두 막지는 않아요.
-- 모니펫이라고 밝히고, 이 조건과 출처(tech-bgs)를 남기고, 고쳤으면 고쳤다고 적어 주세요.
-- 모니펫의 얼굴, 캐릭터, 움직임을 내가 만든 것이라고 하면 안 돼요.
-- 다른 캐릭터나 다른 제품으로 이름을 바꿔 내놓거나 팔면 안 돼요.
-- 모니펫의 공식 제품이거나 허락받은 제품인 것처럼 보이게 하면 안 돼요.
-- 모니펫의 이름, 캐릭터, 그림의 권리를 넘겨주는 것은 아니에요.
+- 클로드 데스크 얼굴이라고 밝히고, 이 조건과 출처(tech-bgs)를 남기고, 고쳤으면 고쳤다고 적어 주세요.
+- 이 얼굴과 움직임을 내가 만든 것이라고 하면 안 돼요.
+- 다른 제품으로 이름을 바꿔 내놓거나 팔면 안 돼요.
+- 클로드 데스크의 공식 제품이거나 허락받은 제품인 것처럼 보이게 하면 안 돼요.
+- 그림의 권리를 넘겨주는 것은 아니에요.
 - 있는 그대로 드려요. 써서 생긴 일은 법이 허용하는 한 책임지지 않아요.
 
-The MoniPet character images and animations under faces/, and the same artwork
-inside asset packs or firmware bundles, are licensed separately: you may use,
-copy, display, modify, and redistribute them, including in your own projects and
+The Claude Desk face images and animations under faces/, and the same artwork
+inside board/claude_assets.bin, are licensed separately: you may use, copy,
+display, modify, and redistribute them, including in your own projects and
 devices, and commercial use is not prohibited as a whole. Keep the artwork
-identified as MoniPet, retain these terms and attribution to tech-bgs, and
-identify your modifications. Do not claim the MoniPet face, character, or
-animations as your own original work. Do not rebrand, market, or sell them as a
-different character, animation collection, or product identity of your own. Do
-not imply that your project is an official or endorsed MoniPet product. No
-ownership in the MoniPet name, character, or artwork is transferred. The artwork
-is provided AS IS, without warranties of any kind; to the extent permitted by
-law, the authors are not liable for claims or damages arising from its use.
+identified as Claude Desk, retain these terms and attribution to tech-bgs, and
+identify your modifications. Do not claim the faces or animations as your own
+original work. Do not rebrand, market, or sell them as a different product
+identity of your own. Do not imply that your project is an official or endorsed
+Claude Desk product. No ownership in the artwork is transferred. The artwork is
+provided AS IS, without warranties of any kind; to the extent permitted by law,
+the authors are not liable for claims or damages arising from its use.
 
 3. 다른 사람이 만든 것 / Third-party materials
 
-보드 프로그램은 TRIIIS-LABS/firmware-taby에서 왔어요. 그 부분과 함께 들어 있는 다른
-프로그램, 아이콘은 각자의 원래 조건을 그대로 따라요. 이 파일이 그 조건을 바꾸지 않아요.
-board/LICENSE-firmware, board/NOTICE-firmware, board/install/bundle/NOTICE,
-board/install/bundle/licenses 를 보세요.
+board/claude_assets.bin 에는 모니펫 보드 프로그램의 기본 파일이 함께 들어 있어요.
+그 보드 프로그램은 TRIIIS-LABS/firmware-taby에서 왔고, 각자의 원래 조건을 그대로
+따라요. 이 파일이 그 조건을 바꾸지 않아요. 자세한 것은
+https://github.com/tech-bgs/monipet 의 board/ 폴더를 보세요.
 
-The firmware is based on TRIIIS-LABS/firmware-taby. That work and the other
-third-party materials keep their own licenses, listed in the files above. This
-file does not relicense them.
+board/claude_assets.bin also contains base files from the MoniPet board
+program, which is based on TRIIIS-LABS/firmware-taby. That work keeps its own
+licenses, listed in the board/ folder of https://github.com/tech-bgs/monipet.
+This file does not relicense them.
 
 Apache License, Version 2.0 (for section 1 above)
 ==========================================================================
