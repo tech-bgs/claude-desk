@@ -1,7 +1,7 @@
 # 클로드 데스크 (Claude Desk)
 
 책상 위 작은 노란 로봇 **클로드 데스크**의 케이스 파일, 얼굴 그림, 보드에 넣는 얼굴 묶음이에요.
-"헤이 클로드" 하고 부르면 대답하는 맥 앱과 함께 써요. 맥 앱은 이 저장소에 들어 있지 않아요.
+"헤이 클로드" 하고 부르면 대답하는 맥 앱과 함께 써요. 맥 앱은 [릴리스](https://github.com/tech-bgs/claude-desk/releases/latest)에서 받아요.
 
 ![표정](faces/전체표정.png)
 
@@ -52,6 +52,15 @@ esptool --port /dev/cu.usbmodem1101 verify-flash 0x440000 board/claude_assets.bi
 
 클로드는 이름 그대로 **Claude**가 대답해요. 맥 앱은 Anthropic의 **Claude Haiku 5.5** (`claude-haiku-5-5`)를 써요.
 맥 안에서 돌아가는 무료 AI는 들어 있지 않아요. 그래서 내 Claude API 키가 꼭 있어야 해요.
+
+**먼저 맥 앱을 설치해요.**
+
+1. [릴리스 페이지](https://github.com/tech-bgs/claude-desk/releases/latest)에서 `ClaudeDesk-0.5.1.dmg`를 받아서 열어요.
+2. `클로드.app`을 `Applications` 폴더로 끌어다 놓아요.
+3. 처음 열 때 "열 수 없음" 창이 뜨면: 시스템 설정 → 개인정보 보호 및 보안 → 아래쪽 "그래도 열기"를 눌러요.
+4. 마이크 권한을 물으면 허용해요. 보드는 USB 선으로 맥에 꽂아 둬요.
+
+**그다음 Claude 키를 넣어요.**
 
 1. **Claude 개발자 페이지에 가입해요.** [platform.claude.com](https://platform.claude.com)에서 가입해요. 평소 쓰는 Claude 구독과는 따로예요.
 2. **크레딧을 충전해요.** 결제(Billing) 메뉴에서 카드로 충전해요. 대답할 때마다 쓴 만큼 여기서 빠져나가요.
