@@ -1,6 +1,6 @@
 # 클짱이 (Klzzangi)
 
-책상 위 작은 노란 로봇 **클짱이**의 케이스 파일, 얼굴 그림, 보드에 넣는 얼굴 묶음이에요.
+책상 위 작은 노란 로봇 **클짱이**의 맥 앱 코드, 케이스 파일, 얼굴 그림, 보드에 넣는 얼굴 묶음이에요.
 이름을 부르면 Claude가 대답해요.
 
 **만드는 순서는 [클짱이 시작하기](https://tech-bgs.github.io/klzzangi/start/) 페이지에 있어요.** 그 페이지대로 하면 돼요.
@@ -35,6 +35,35 @@
 | `case/claude-stand.stl` | 받침대 |
 
 Bambu Lab A1, 노란 PLA, 0.12mm 층 높이, 바깥 브림으로 뽑았어요.
+
+## 맥 앱 직접 만들기
+
+맥 앱 코드는 `app/` 에 있어요. 직접 만든 앱은 주문번호 없이 써요.
+
+```bash
+xcode-select --install   # 처음 한 번
+cd app
+./build-app.sh
+open build/클짱이.app
+```
+
+- M1 이상 맥, macOS 14 이상이 필요해요.
+- 받아 적기(whisper.cpp)와 무료 AI 엔진(llama.cpp)은 저장소에 없어요. [릴리스](https://github.com/tech-bgs/klzzangi/releases/latest)의 앱을 `/Applications`에 먼저 깔아 두면 거기서 복사해요.
+- Claude 키는 직접 만들어 넣어요. 방법은 [시작하기](https://tech-bgs.github.io/klzzangi/start/) 4번에 있어요.
+
+### 보드 직접 넣기
+
+1. [모니펫 저장소](https://github.com/tech-bgs/monipet)의 설명대로 보드에 모니펫을 넣어요.
+2. 그다음 노란 얼굴 묶음만 바꿔 넣어요.
+
+```bash
+pip install esptool
+ls /dev/cu.usbmodem*
+esptool --port /dev/cu.usbmodem1101 write-flash 0x440000 board/claude_assets.bin
+esptool --port /dev/cu.usbmodem1101 verify-flash 0x440000 board/claude_assets.bin
+```
+
+`/dev/cu.usbmodem1101`은 `ls`에서 나온 이름으로 바꿔 주세요. 잘 되면 화면 전체가 노랗게 바뀌고 검은 선으로 된 얼굴이 나와요.
 
 ## 얼굴 고치기
 
